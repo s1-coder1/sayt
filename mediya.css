@@ -1,0 +1,44 @@
+@media screen and (max-width:990px){
+    .text{
+        flex-direction: column;
+    }
+    .dd{
+        width: 500px;
+        gap: 15px;
+    }
+
+}
+@media screen and (max-width:414px) {
+    .AA{
+        font-size: 20px;
+        text-align: center;
+    }
+    .dd{
+        width: 400px;
+        height: 650px;
+        gap: 0px;
+        position: absolute;
+        top: 25px;
+
+    }
+    .ja img{
+        display: none;
+    }
+    .ja {
+        gap: 0px;
+        position: relative;
+    }
+    .dd h4{
+        /* margin-bottom: 50px; */
+        font-size: 10px;
+        padding: 0px 15px;
+    }
+    span{
+        display: none;
+    }
+}
+@media screen and (max-width:670px) {
+    span{
+        font-size: 20px;
+    }
+}
